@@ -9,7 +9,7 @@
 
 checks:
   lint:                                  # codespell over the theme and its example site (the theme has no linter of its own)
-    image: python:3.13.17-bookworm@sha256:a3799099b64fd333f262768c7a64733f6e4edb7bc569813710a100214bdcf278
+    image: python:3.15.3-bookworm@sha256:24821a1f4b9c4e486aa3f4229dee2c509587aa71e52141ed8bb7aca96f83ab14
     run: sh ci/lint.sh
 
   build:                                 # exampleSite built with the theme, as netlify.toml builds the demo
